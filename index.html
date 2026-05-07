@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MARIUS Assembly Manual</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffdb00'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-size='20' font-family='Arial' font-weight='900' fill='%230058a3'%3EIKEA%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="manual-shell" aria-label="MARIUS stool assembly guide">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="MARIUS assembly home">
+          <span class="brand-mark">IKEA</span>
+          <span class="brand-title">MARIUS</span>
+        </a>
+        <nav class="chapter-nav" aria-label="Manual sections">
+          <button class="chapter-button is-active" data-page="0">Cover</button>
+          <button class="chapter-button" data-page="1">Safety</button>
+          <button class="chapter-button" data-page="2">Parts</button>
+          <button class="chapter-button" data-page="3">Build</button>
+        </nav>
+      </header>
+
+      <section class="book-area">
+        <button class="page-tab page-tab--prev" aria-label="Previous page">
+          <span aria-hidden="true">‹</span>
+        </button>
+
+        <article class="book" aria-live="polite">
+          <div class="page page--left">
+            <p class="page-kicker" id="page-kicker">Manual page 01</p>
+            <h1 id="page-title">MARIUS Stool Assembly</h1>
+            <p class="page-copy" id="page-copy">
+              A clearer, web-friendly version of the original instruction booklet. Move through it like a printed manual.
+            </p>
+            <div class="page-actions" id="page-actions"></div>
+          </div>
+
+          <div class="page page--right">
+            <div class="fold" aria-hidden="true"></div>
+            <div class="visual-card" id="visual-card"></div>
+          </div>
+        </article>
+
+        <button class="page-tab page-tab--next" aria-label="Next page">
+          <span aria-hidden="true">›</span>
+        </button>
+      </section>
+
+      <footer class="manual-footer">
+        <div class="page-dots" aria-label="Page selector"></div>
+        <p id="page-number">01 / 06</p>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
